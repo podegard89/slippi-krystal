@@ -46,8 +46,8 @@ export const site: SiteConfig = {
   },
   nav: [
     { label: "Home", href: "/" },
+    { label: "Upload", href: "/upload" },
     { label: "About", href: "/about" },
-    { label: "Contact", href: "/contact" },
     { label: "Legal", href: "/legal" },
   ],
   seo: {
