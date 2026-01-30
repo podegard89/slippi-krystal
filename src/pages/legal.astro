@@ -13,22 +13,15 @@ const title = `Legal — ${site.name}`;
   <article class="prose">
     <h1>Legal</h1>
 
-    <p>
-      This website is provided as-is, without any guarantee or warranty.
-    </p>
+    <p>If you have any legal concerns, please contact the site owner.</p>
 
-    <p>
-      Content published on this site may be modified or removed at any time.
-    </p>
-
-    <p>
-      If you have any legal concerns, please contact the site owner.
-    </p>
-
-    {site.author.email && (
-      <p>
-        Contact: <a href={`mailto:${site.author.email}`}>{site.author.email}</a>
-      </p>
-    )}
+    {
+      site.author.email && (
+        <p>
+          Contact:{" "}
+          <a href={`mailto:${site.author.email}`}>{site.author.email}</a>
+        </p>
+      )
+    }
   </article>
 </Base>

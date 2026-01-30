@@ -5,27 +5,19 @@ import { site } from "../content/site";
 const title = `About — ${site.name}`;
 ---
 
-<Base
-  title={title}
-  description={`About ${site.name}`}
-  canonicalPath="/about"
->
+<Base title={title} description={`About ${site.name}`} canonicalPath="/about">
   <article class="prose">
     <h1>About</h1>
 
-    <p class="lead">
-      {site.name} is a minimal Astro baseline focused on structure, clarity, and
-      build-time decisions.
+    <p>
+      {site.name} is the passion project of Pearce, AKA Dragedo. Spawned from a deep
+      admiration for the Slippi project as not only a feat of engineering, but also
+      as a crucial contribution to the community I've called home.
     </p>
 
     <p>
-      This starter intentionally avoids UI kits, heavy abstractions, and runtime
-      JavaScript. It provides a solid foundation for websites that value
-      performance, accessibility, and long-term maintainability.
-    </p>
-
-    <p>
-      You are expected to adapt it, extend it, and make it your own.
+      The focus of this project is to provide interesting analysis on how Super
+      Smash Bros. Melee gets played on Slippi through player-provided data.
     </p>
   </article>
 </Base>

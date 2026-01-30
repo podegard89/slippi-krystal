@@ -7,7 +7,7 @@ const jsonLd = {
   "@type": "WebSite",
   name: site.name,
   url: site.url,
-  inLanguage: site.locale
+  inLanguage: site.locale,
 };
 ---
 
@@ -18,24 +18,51 @@ const jsonLd = {
   jsonLd={jsonLd}
 >
   <article class="prose">
-    <h1>{site.tagline}</h1>
-    <p class="lead">{site.description}</p>
+    <section class="heading">
+      <h1>{site.tagline}</h1>
+      <p class="lead">{site.description}</p>
+    </section>
 
-    <section class="block">
-      <h2>What this is</h2>
+    <section class="block section-1">
+      <h2>Contribute today</h2>
       <p>
-        Astro Baseline is a boring starter: clear structure, SEO defaults, and minimal CSS.
-        No UI kit. No framework runtime.
+        Slippi Krystal relies on player-provided data. Follow the steps below
+        and get involved!
       </p>
     </section>
 
-    <section class="block">
-      <h2>Next steps</h2>
-      <ul>
-        <li>Customize <code>src/content/site.ts</code></li>
-        <li>Adjust tokens in <code>src/styles/partials/tokens.css</code></li>
-        <li>Add your pages and components</li>
-      </ul>
+    <section class="block section-2">
+      <ol>
+        <a href="/signup" class="nav__link">
+          <li>
+            <strong>Create</strong> your Slippi Krystal account
+          </li></a
+        >
+        <a href="/upload" class="nav__link">
+          <li>
+            <strong>Upload</strong> your personal .slp files
+          </li></a
+        >
+        <li>
+          See your own matches in the bigger picture of matches played on Slippi
+        </li>
+        <li>???</li>
+        <li>Profit</li>
+      </ol>
     </section>
   </article>
 </Base>
+
+<style>
+  .section-1 {
+    background-color: blueviolet;
+  }
+
+  .section-2 {
+    background-color: mediumseagreen;
+  }
+
+  .prose {
+    padding: 0 10px 0 10px;
+  }
+</style>

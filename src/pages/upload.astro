@@ -14,16 +14,11 @@ const title = `Upload — ${site.name}`;
   <article class="prose">
     <h1>Upload slippi files 🦊🐸</h1>
 
-    <p class="lead">
-      Upload a slippi file here:
-    </p>
-
     <p class="warning">
-        ‼️WE DO NOT STORE UPLOADED FILES
-        WE CANNOT RECOVER LOST FILES‼️
+      ‼️WE DO NOT STORE YOUR FILES WE CANNOT RECOVER LOST FILES‼️
     </p>
 
-    <form class="upload-form" enctype="multipart/form-data">      
+    <form class="upload-form" enctype="multipart/form-data">
       <input type="file" id="slp-file" name="slp_file" accept=".slp" required />
       <button type="submit">Upload</button>
     </form>
@@ -45,16 +40,25 @@ const title = `Upload — ${site.name}`;
       if (file instanceof File && file.name.endsWith(".slp")) {
         const game = new SlippiGame(await file.arrayBuffer());
 
-        if (game.getStats() === undefined) return;
-
-        const stats = game.getStats()!.overall;
-        console.log(stats);
+        const stats = game.getStats();
 
         const metadata = game.getMetadata();
-        console.log(metadata);
 
-        const matchInfo = game.getSettings()!.matchInfo;
-        console.log(matchInfo);
+        const settings = game.getSettings();
+
+        if (
+          stats === undefined ||
+          metadata === undefined ||
+          settings === undefined
+        ) {
+          // temporary error handling
+          window.alert("File bad");
+          return;
+        }
+
+        console.log(stats.overall);
+        console.log(metadata);
+        console.log(settings.matchInfo);
       }
     };
 
@@ -76,5 +80,10 @@ const title = `Upload — ${site.name}`;
   .warning {
     color: red;
     background-color: pink;
+  }
+
+  article {
+    background-color: blueviolet;
+    padding: 10px;
   }
 </style>

@@ -30,9 +30,9 @@ export type SiteConfig = {
 
 export const site: SiteConfig = {
   name: "Slippi Krystal",
-  tagline: "Slippi data like you've seen it 👀",
+  tagline: "Slippi data central 👀🦊🐸",
   description:
-    "A place for the melee community to share data and engage with melee trends",
+    "A place for the melee community to share data and engage with SSBM trends...",
   url: import.meta.env.SITE_URL ?? "https://slippikrystal.gg",
   locale: "en",
   author: {
